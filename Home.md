@@ -1,6 +1,6 @@
-Matfinder HelloWorld
+# Matfinder HelloWorld
 
-How to install
+## How to install
 
 1.If have no "dropins" folder that make a folder and name "dropins" in your Eclipse(or MAT) home path
 
@@ -10,7 +10,8 @@ How to install
 
 4.restart your eclipse or mat
 
-How to run
+## How to run
+
 If you install matfinder to eclipse,then you must jump to eclipse's plugin folder and run follow cmd.
 ...\plugins>java -Dosgi.bundles=org.eclipse.mat.dtfj@4:start,org.eclipse.equinox.common@2:start,org.eclipse.update.configurator@3:start,org.eclipse.core.runtime@start -jar org.eclipse.equinox.launcher_1.3.0.v20140415-2008.jar -consoleLog -application org.eclipse.mat.api.parse "...\xxx.hprof" "...\FinderTask.xml"
 
