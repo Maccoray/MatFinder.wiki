@@ -24,20 +24,7 @@ MemoryAnalyzer -consolelog -application org.eclipse.mat.api.parse "...\xxx.hprof
 
 **...\FinderTask.xml**:A file like follow contents in it(you can use local xml to do it.In project "additional" folder).
 
-<?xml version="1.0" encoding="UTF-8"?>
-<section name="FinderSS">
-	<query name="Overview">
-		<param key="html.show_table_header" value="false"/>
-		<command>
-			heap_dump_overview
-		</command>
-	</query>
-	<query name="Find Cloud Analyze">
-		<command>
-			FindCloudDebug -p .../MemoryRulesConfig.xml  -o .../outputfolder
-		</command>
-	</query>
-</section>
+And in FinderTask.xml,you will find the following xml-tag,and they are:
 
 **.../MemoryRulesConfig.xml**:A memory rule config file is created by MatFinder(see section:How to create memory rule).
 
