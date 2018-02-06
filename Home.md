@@ -26,6 +26,6 @@ MemoryAnalyzer -consolelog -application org.eclipse.mat.api.parse "...\xxx.hprof
 
 And in FinderTask.xml,you will find the following xml-tag,and they are:
 
-**.../MemoryRulesConfig.xml**:A memory rule config file is created by MatFinder(see section:How to create memory rule).
+**.../MemoryRulesConfig.xml**:A memory rule config file is created by MatFinder(see section:https://github.com/Maccoray/MatFinder/wiki/Memory-rule).
 
 **.../outputfolder**:Output file created by the cmd runing after(see section:What's mean of the outputfiles).
