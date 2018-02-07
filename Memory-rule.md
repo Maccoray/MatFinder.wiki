@@ -24,5 +24,5 @@ Click the toolbar button on hprof editor view top which from "Open Query Browser
 
 Click Finish,then there are "BitmapBreakList.csv" and "GCPaths.xml" in output file path.
 
-Or you can using MatFinder HelloWorld's CMD run.
+Or you can using MatFinder HelloWorld's CMD run(https://github.com/Maccoray/MatFinder/wiki).
 
